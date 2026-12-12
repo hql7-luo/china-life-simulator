@@ -130,3 +130,5 @@ Focused fixes and carefully reviewed content improvements are welcome. Please ru
 ## License
 
 Released under the [MIT License](./LICENSE).
+
+Independent project by Haoqi Luo. I chose the question, checked the data and results, and decided the conclusions. AI coding tools helped with the implementation.
